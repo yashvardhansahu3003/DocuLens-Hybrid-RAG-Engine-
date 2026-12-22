@@ -1,0 +1,25 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Local Databases & Runtime Index / Upload Artifacts
+*.db
+*.sqlite
+*.sqlite3
+data/index/*
+!data/index/.gitkeep
+data/uploads/*
+!data/uploads/.gitkeep
+.huggingface/
+*.log
+.DS_Store

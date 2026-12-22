@@ -1,0 +1,477 @@
+[
+  {
+    "id": "Q01",
+    "category": "architecture",
+    "history": [],
+    "query": "How many active time series per shard can Meridian Core v4.2 sustain and what is its p99 hot query latency?",
+    "expected_pages": [1],
+    "required_facts": ["2.4 million", "180 ms"]
+  },
+  {
+    "id": "Q02",
+    "category": "architecture",
+    "history": [],
+    "query": "What is the minimum Linux kernel version and filesystem requirement for Meridian Core v4.2?",
+    "expected_pages": [1],
+    "required_facts": ["5.15", "xfs"]
+  },
+  {
+    "id": "Q03",
+    "category": "architecture",
+    "history": [],
+    "query": "How many virtual buckets does JumpHash use and what are the default RF, W, and R values?",
+    "expected_pages": [2],
+    "required_facts": ["1,024", "rf=3"]
+  },
+  {
+    "id": "Q04",
+    "category": "architecture",
+    "history": [],
+    "query": "What is the hinted-handoff per-peer disk cap and unhealthy replica grace period?",
+    "expected_pages": [2],
+    "required_facts": ["12 gib", "45 seconds"]
+  },
+  {
+    "id": "Q05",
+    "category": "config_flag",
+    "history": [],
+    "query": "At what queue depth does meridian-gateway trigger hard backpressure with HTTP 429?",
+    "expected_pages": [3, 16],
+    "required_facts": ["92%", "429"]
+  },
+  {
+    "id": "Q06",
+    "category": "architecture",
+    "history": [],
+    "query": "How much cross-AZ ingress bandwidth does Zstandard level 3 compression save?",
+    "expected_pages": [3],
+    "required_facts": ["68%", "0.4 ms"]
+  },
+  {
+    "id": "Q07",
+    "category": "config_flag",
+    "history": [],
+    "query": "What are the 16-byte WAL record header fields and magic bytes in Meridian?",
+    "expected_pages": [4],
+    "required_facts": ["0x4d524434", "crc32c"]
+  },
+  {
+    "id": "Q08",
+    "category": "config_flag",
+    "history": [],
+    "query": "What is the default MERIDIAN_WAL_FSYNC_MODE and its sync interval?",
+    "expected_pages": [4, 19],
+    "required_facts": ["periodic", "250 ms"]
+  },
+  {
+    "id": "Q09",
+    "category": "architecture",
+    "history": [],
+    "query": "When does the MemTable flush to an L0 disk block?",
+    "expected_pages": [5],
+    "required_facts": ["512 mib", "2 hours"]
+  },
+  {
+    "id": "Q10",
+    "category": "config_flag",
+    "history": [],
+    "query": "What are the defaults for --compaction-max-threads and --compaction-io-limit-mbps?",
+    "expected_pages": [6, 19],
+    "required_facts": ["6", "350"]
+  },
+  {
+    "id": "Q11",
+    "category": "config_flag",
+    "history": [],
+    "query": "What does --raft-pre-vote=true prevent and how fast are leader lease reads?",
+    "expected_pages": [7],
+    "required_facts": ["term", "0.2 ms"]
+  },
+  {
+    "id": "Q12",
+    "category": "architecture",
+    "history": [],
+    "query": "What is the hedged scatter fanout delay and median hit ratio of the 4 GiB query result cache?",
+    "expected_pages": [8],
+    "required_facts": ["45 ms", "74%"]
+  },
+  {
+    "id": "Q13",
+    "category": "lexical_code",
+    "history": [],
+    "query": "What triggers ERR-4102 and what is the default --query-max-samples limit?",
+    "expected_pages": [9, 18],
+    "required_facts": ["50,000,000", "err-4102"]
+  },
+  {
+    "id": "Q14",
+    "category": "architecture",
+    "history": [],
+    "query": "What is the default size of the cold-lru NVMe cache and prefetch extent size?",
+    "expected_pages": [10],
+    "required_facts": ["200 gib", "4 mib"]
+  },
+  {
+    "id": "Q15",
+    "category": "architecture",
+    "history": [],
+    "query": "What are the sustained samples/s and active series cap for the enterprise tenant tier?",
+    "expected_pages": [11],
+    "required_facts": ["1,200,000", "12,000,000"]
+  },
+  {
+    "id": "Q16",
+    "category": "architecture",
+    "history": [],
+    "query": "What apiVersion and storageClassName are used in the MeridianCluster CRD?",
+    "expected_pages": [12],
+    "required_facts": ["telemetry.meridian.io/v1alpha2", "nvme-xfs-local"]
+  },
+  {
+    "id": "Q17",
+    "category": "architecture",
+    "history": [],
+    "query": "In what order must components be upgraded from v4.1 to v4.2?",
+    "expected_pages": [13],
+    "required_facts": ["meridian-raft", "storage"]
+  },
+  {
+    "id": "Q18",
+    "category": "architecture",
+    "history": [],
+    "query": "What is the mTLS leaf certificate TTL and how often are certificates hot-reloaded?",
+    "expected_pages": [14],
+    "required_facts": ["24-hour", "60 seconds"]
+  },
+  {
+    "id": "Q19",
+    "category": "architecture",
+    "history": [],
+    "query": "What are the production SLOs for Ingest Availability and WAL Fsync Duration?",
+    "expected_pages": [15],
+    "required_facts": ["99.95%", "8 ms"]
+  },
+  {
+    "id": "Q20",
+    "category": "lexical_code",
+    "history": [],
+    "query": "What causes ERR-4014 and what is the maximum uncompressed OTLP batch size before ERR-4011?",
+    "expected_pages": [11, 16],
+    "required_facts": ["115%", "16 mib"]
+  },
+  {
+    "id": "Q21",
+    "category": "lexical_code",
+    "history": [],
+    "query": "What causes ERR-4209 and what command repairs it?",
+    "expected_pages": [17, 20],
+    "required_facts": ["walcrcmismatch", "--truncate-corrupt-tail"]
+  },
+  {
+    "id": "Q22",
+    "category": "lexical_code",
+    "history": [],
+    "query": "What clock drift threshold triggers ERR-4314?",
+    "expected_pages": [18, 21],
+    "required_facts": ["250 ms", "clockskewviolation"]
+  },
+  {
+    "id": "Q23",
+    "category": "architecture",
+    "history": [],
+    "query": "How much RAM should be planned per 1 million active time series in capacity sizing?",
+    "expected_pages": [23],
+    "required_facts": ["12 gib", "25%"]
+  },
+  {
+    "id": "Q24",
+    "category": "architecture",
+    "history": [],
+    "query": "What are the RPO and RTO targets for cross-region disaster recovery?",
+    "expected_pages": [24],
+    "required_facts": ["5 minutes", "15 minutes"]
+  },
+  {
+    "id": "Q25",
+    "category": "architecture",
+    "history": [],
+    "query": "Which endpoint handles Prometheus Remote Write and what is the SEV-1 paging SLA?",
+    "expected_pages": [3, 25],
+    "required_facts": ["/v2/ingest/prom", "5 minutes"]
+  },
+  {
+    "id": "Q26",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "What causes ERR-4209 in meridian-storage?"},
+      {"role": "assistant", "content": "ERR-4209 (WalCrcMismatch) indicates a corrupted WAL frame checksum."}
+    ],
+    "query": "What should I copy before running the repair command on it?",
+    "expected_pages": [17, 20],
+    "required_facts": ["quarantine", "seg-"]
+  },
+  {
+    "id": "Q27",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "Tell me about MERIDIAN_WAL_FSYNC_MODE durability options."},
+      {"role": "assistant", "content": "There are three modes: strict, periodic, and os_buffered."}
+    ],
+    "query": "Which one should financial audit tenants use and what is its throughput?",
+    "expected_pages": [4],
+    "required_facts": ["strict", "95k"]
+  },
+  {
+    "id": "Q28",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "How does tiered compaction work across L0, L1, and L2?"},
+      {"role": "assistant", "content": "Compaction merges L0 2-hour blocks into L1 12-hour and L2 48-hour blocks."}
+    ],
+    "query": "What happens if I set its max threads flag higher than CPU cores minus 2?",
+    "expected_pages": [6],
+    "required_facts": ["degrades", "p99"]
+  },
+  {
+    "id": "Q29",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "What is the default --tombstone-retention-hrs setting for compaction?"},
+      {"role": "assistant", "content": "Tombstones are retained before hard-purging GDPR-deleted series."}
+    ],
+    "query": "What is the exact default value in hours?",
+    "expected_pages": [6],
+    "required_facts": ["72"]
+  },
+  {
+    "id": "Q30",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "How does meridian-raft configure heartbeat and election timing?"},
+      {"role": "assistant", "content": "meridian-raft uses --raft-heartbeat-ms and --raft-election-timeout-ms."}
+    ],
+    "query": "What are their default millisecond values?",
+    "expected_pages": [7, 19],
+    "required_facts": ["150", "1500"]
+  },
+  {
+    "id": "Q31",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "What is ERR-4204 MemTableBacklogCritical?"},
+      {"role": "assistant", "content": "It triggers when frozen MemTables exceed pending flush limits."}
+    ],
+    "query": "How many frozen MemTables trigger it and what does storage pause?",
+    "expected_pages": [5, 17],
+    "required_facts": ["3", "shard registrations"]
+  },
+  {
+    "id": "Q32",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "How does /v2/ingest/otlp handle out-of-order samples?"},
+      {"role": "assistant", "content": "Samples outside the configured OOO window are dropped."}
+    ],
+    "query": "Which flag controls that window and what metric increments?",
+    "expected_pages": [3, 19],
+    "required_facts": ["--ingest-ooo-window-min", "meridian_ooo_dropped_total"]
+  },
+  {
+    "id": "Q33",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "Explain object store tiering to S3 or GCS."},
+      {"role": "assistant", "content": "L2 blocks age out past --local-hot-retention-days and upload as Parquet."}
+    ],
+    "query": "What multipart chunk size and integrity hash does it use?",
+    "expected_pages": [10],
+    "required_facts": ["64 mib", "sha-256"]
+  },
+  {
+    "id": "Q34",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "What happens during a zero-downtime upgrade from v4.1 to v4.2?"},
+      {"role": "assistant", "content": "Components roll from Raft control plane down to storage and gateways."}
+    ],
+    "query": "What flag keeps rollback safe and for how many hours?",
+    "expected_pages": [13],
+    "required_facts": ["--wal-format-version=v4_compat", "72 hours"]
+  },
+  {
+    "id": "Q35",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "How does Meridian secure administrative audit logs?"},
+      {"role": "assistant", "content": "Mutations are logged to /var/log/meridian/audit.jsonl."}
+    ],
+    "query": "What cryptographic mechanism prevents tampering with it?",
+    "expected_pages": [14],
+    "required_facts": ["hmac-sha256"]
+  },
+  {
+    "id": "Q36",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "What are the golden signals SLOs for Meridian?"},
+      {"role": "assistant", "content": "Meridian tracks availability, ingest latency, query latency, WAL fsync, and compaction lag."}
+    ],
+    "query": "What is the paging alert threshold for Compaction Lag?",
+    "expected_pages": [15],
+    "required_facts": ["12", "15 minutes"]
+  },
+  {
+    "id": "Q37",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "Tell me about PodDisruptionBudget settings in the Kubernetes Operator."},
+      {"role": "assistant", "content": "meridian-operator manages PDBs and StatefulSets for MeridianCluster."}
+    ],
+    "query": "What error code occurs if minAvailable violates quorum during a drain?",
+    "expected_pages": [12, 18],
+    "required_facts": ["err-4302"]
+  },
+  {
+    "id": "Q38",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "What causes ERR-4302 and ERR-4306 in meridian-gateway?"},
+      {"role": "assistant", "content": "They indicate WriteQuorumUnavailable and RaftLeaderUnknown."}
+    ],
+    "query": "After how many milliseconds do circuit breakers fail fast on them?",
+    "expected_pages": [18],
+    "required_facts": ["300 ms"]
+  },
+  {
+    "id": "Q39",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "How do I recover from Raft split-brain or quorum loss?"},
+      {"role": "assistant", "content": "Inspect voter health first with meridianctl raft status."}
+    ],
+    "query": "When is --force-single-voter safe to run and why is it dangerous otherwise?",
+    "expected_pages": [21],
+    "required_facts": ["2 of 3", "dual leaders"]
+  },
+  {
+    "id": "Q40",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "We are seeing querier OOMKilled Exit Code 137 from label explosion."},
+      {"role": "assistant", "content": "Check high-cardinality labels causing ERR-4014."}
+    ],
+    "query": "Which meridianctl command finds the offending label keys?",
+    "expected_pages": [22],
+    "required_facts": ["top-labels", "cardinality"]
+  },
+  {
+    "id": "Q41",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "In Incident Runbook 03 for high-cardinality label explosion, how do we stop new series?"},
+      {"role": "assistant", "content": "You can apply a dynamic gateway drop filter."}
+    ],
+    "query": "What exact CLI subcommand applies that drop filter?",
+    "expected_pages": [22],
+    "required_facts": ["add-drop-label"]
+  },
+  {
+    "id": "Q42",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "Look at Incident Runbook 01 for WAL stall and disk saturation."},
+      {"role": "assistant", "content": "Step 1 checks disk headroom and Step 2 quarantines any corrupt tail."}
+    ],
+    "query": "Which metric confirms zero replay lag before closing it?",
+    "expected_pages": [20],
+    "required_facts": ["meridian_wal_replay_lag_seconds"]
+  },
+  {
+    "id": "Q43",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "What hardware profile was used in the capacity sizing benchmarks?"},
+      {"role": "assistant", "content": "Benchmarks ran on AWS i4i.2xlarge instances."}
+    ],
+    "query": "What sustained ingest rate and hot storage does the Medium Prod profile handle?",
+    "expected_pages": [23],
+    "required_facts": ["1.8m", "8.5 tb"]
+  },
+  {
+    "id": "Q44",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "What are the tenant tiers in Multi-Tenant Isolation?"},
+      {"role": "assistant", "content": "The tiers are starter, growth, and enterprise."}
+    ],
+    "query": "What query concurrency limit applies to the growth tier?",
+    "expected_pages": [11],
+    "required_facts": ["24", "150,000"]
+  },
+  {
+    "id": "Q45",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "What is ERR-4003 LabelLimitExceeded?"},
+      {"role": "assistant", "content": "It occurs when an incoming sample has too many labels."}
+    ],
+    "query": "What is the maximum label count per sample and max label value length?",
+    "expected_pages": [3, 16],
+    "required_facts": ["64", "2 kib"]
+  },
+  {
+    "id": "Q46",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "How does --query-max-lookback-hrs guard raw PromQL scans?"},
+      {"role": "assistant", "content": "It defaults to 720 hours (30 days) unless force=true is passed."}
+    ],
+    "query": "What do SREs use instead for 30-day SLO burn-rate dashboards?",
+    "expected_pages": [9],
+    "required_facts": ["recording rules"]
+  },
+  {
+    "id": "Q47",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "What TLS cipher suites are permitted in Meridian Core v4.2?"},
+      {"role": "assistant", "content": "Inter-service RPCs enforce TLS 1.3 mTLS."}
+    ],
+    "query": "Name the two minimum cipher suites and the RBAC roles.",
+    "expected_pages": [14],
+    "required_facts": ["tls_aes_256_gcm_sha384", "read-only-auditor"]
+  },
+  {
+    "id": "Q48",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "How do sealed WAL segments become eligible for deletion?"},
+      {"role": "assistant", "content": "Segments seal at 128 MiB or 30 minutes."}
+    ],
+    "query": "After what conditions can they be deleted?",
+    "expected_pages": [4],
+    "required_facts": ["l0 sstables", "object storage"]
+  },
+  {
+    "id": "Q49",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "What does ERR-4215 ObjectUploadFailed mean?"},
+      {"role": "assistant", "content": "S3 or GCS PutObject failed during tiering."}
+    ],
+    "query": "After how many retries does it fail and what should you check?",
+    "expected_pages": [17],
+    "required_facts": ["5 retries", "iam role"]
+  },
+  {
+    "id": "Q50",
+    "category": "multi_turn_followup",
+    "history": [
+      {"role": "user", "content": "What Slack channel receives SEV-3 cardinality cap notifications?"},
+      {"role": "assistant", "content": "SEV-3 notifications alert tenant owners via webhook."}
+    ],
+    "query": "Which exact channel name is configured for it?",
+    "expected_pages": [25],
+    "required_facts": ["#obs-quota-alerts"]
+  }
+]
